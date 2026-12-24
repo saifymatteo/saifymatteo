@@ -32,6 +32,9 @@
   "overrides": {
     "monaco-editor": {
       "dompurify": "^3.4.18"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
     }
   },
   "devDependencies": {
